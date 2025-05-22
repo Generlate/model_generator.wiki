@@ -1,4 +1,4 @@
-test4 \n
+test4 br
     - [Test](https://github.com/Generlate/model_generator/wiki/Test)
     - [Test](https://github.com/Generlate/model_generator/wiki/Test)
         - [Test](https://github.com/Generlate/model_generator/wiki/Test)
